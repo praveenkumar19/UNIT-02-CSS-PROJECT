@@ -1,0 +1,260 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Dr. PK Clinic</title>
+    <link rel="icon" href ="logoot.png" type="image/png">
+    <link rel="stylesheet" href="appointment01.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="top-nav">
+        <div class="nav-left">
+            <div class="logo"><img src="logoot.png" width="60">Dr. PK Clinic</div>
+        </div>
+        <div class="nav-right">
+            <a href="homepage01.html">Home</a>
+            <a href="appointment01.html">Appointment</a>
+            <a href="about01.html">About</a>
+            <a href="services01.html">Services</a>
+            <a href="testimonials01.html">Testimonials</a>
+            <a href="contact01.html">Contact</a>
+            <a href="shopping01.html">Shopping</a>
+            <a href="login01.html" id="loginLink">Login</a>
+        </div>
+    </nav>
+    <br><br><br>
+
+    <!-- TIMINGS TABLE -->
+    <h2>TIMINGS</h2>
+<table class="timings-table">
+    <thead>
+        <tr>
+            <th>DAY</th>
+            <th>MORNING</th>
+            <th>EVENING</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>MONDAY</td>
+            <td>9:00am - 01:00pm</td>
+            <td>4:00pm - 10:30pm</td>
+        </tr>
+        <tr>
+            <td>TUESDAY</td>
+            <td>9:00am - 01:00pm</td>
+            <td>4:00pm - 10:30pm</td>
+        </tr>
+        <tr>
+            <td>WEDNESDAY</td>
+            <td>9:00am - 01:00pm</td>
+            <td>4:00pm - 10:30pm</td>
+        </tr>
+        <tr>
+            <td>THURSDAY</td>
+            <td>9:00am - 01:00pm</td>
+            <td>4:00pm - 10:30pm</td>
+        </tr>
+        <tr>
+            <td>FRIDAY</td>
+            <td>9:00am - 01:00pm</td>
+            <td>4:00pm - 10:30pm</td>
+        </tr>
+        <tr>
+            <td>SATURDAY</td>
+            <td>9:00am - 01:00pm</td>
+            <td>4:00pm - 10:30pm</td>
+        </tr>
+        <tr>
+            <td>SUNDAY</td>
+            <td>9:00am - 12:00pm</td>
+            <td>-</td>
+        </tr>
+        <tr>
+            <td colspan="3">GOVERNMENT HOLIDAYS WILL BE HOLIDAY</td>
+        </tr>
+    </tbody>
+</table>
+
+
+    <!-- APPOINTMENT FORM -->
+    <h2>🗓️ Book an Appointment</h2>
+    <form>
+        <fieldset>
+            <label>Name:</label>
+            <input type="text" placeholder="Your Name" required><br><br>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Your Email" required><br><br>
+
+            <label>Phone:</label>
+            <input type="text" pattern="[0-9]{10}" placeholder="Your Phone" required><br><br>
+
+            <label>Age:</label>
+            <input type="number" placeholder="Enter your age" required><br><br>
+
+            <label>Appointment Date:</label>
+            <input type="date" required><br><br>
+
+            <label>Appointment Time:</label>
+            <input type="time" required><br><br>
+        </fieldset>
+
+        <!-- Health Questions -->
+        <fieldset class="form-section">
+            <legend>🤔 How Are You Feeling Today?</legend>
+            <label><input type="checkbox" name="feeling" value="good"> 😊 Feeling Good</label><br>
+            <label><input type="checkbox" name="feeling" value="okay"> 😐 Just Okay</label><br>
+            <label><input type="checkbox" name="feeling" value="not-well"> 😷 Not Well</label><br>
+            <label><input type="checkbox" name="feeling" value="body-pain"> 🥲 Body Pain</label><br>
+            <label><input type="checkbox" name="feeling" value="tiredness"> 🛌🏻 Tiredness</label>
+        </fieldset>
+
+        <fieldset class="form-section">
+            <legend>🕒 How Long Have You Been Sick?</legend>
+            <label><input type="radio" name="duration" value="today"> Today 😇</label><br>
+            <label><input type="radio" name="duration" value="1-week"> 1 Week 🤒</label><br>
+            <label><input type="radio" name="duration" value="1-month"> 1 Month 😬</label><br>
+            <label><input type="radio" name="duration" value="long-time"> From long time 😅</label>
+        </fieldset>
+
+        <fieldset class="form-section">
+            <legend>💊 You Tried Any Home Remedies</legend>
+            <label><input type="checkbox" name="remedies" value="ginger-honey"> Ginger + Honey</label><br>
+            <label><input type="checkbox" name="remedies" value="google-advice"> Google Advice</label><br>
+            <label><input type="checkbox" name="remedies" value="belief"> “It will be fine” belief</label><br>
+            <label><input type="checkbox" name="remedies" value="nothing"> Nothing 😎</label>
+        </fieldset>
+
+        <fieldset class="form-section">
+            <legend>🤧 Choose Your Acting Style</legend>
+            <label><input type="radio" name="acting-style" value="overacting"> 🎭 Overacting Patient</label><br>
+            <label><input type="radio" name="acting-style" value="too-cool"> 😎 Too Cool Patient</label><br>
+            <label><input type="radio" name="acting-style" value="panic"> 😨 Panic Patient</label><br>
+            <label><input type="radio" name="acting-style" value="silent"> 🤕 Silent Sufferer</label>
+        </fieldset>
+
+        <fieldset class="form-section">
+            <legend>😱 Why Are You Here?</legend>
+            <label><input type="radio" name="reason" value="slight-pain"> Slight pain 🤕</label><br>
+            <label><input type="radio" name="reason" value="google-scared"> Google scared me 😨</label><br>
+            <label><input type="radio" name="reason" value="mom-forced"> Mom forced me 😆</label><br>
+            <label><input type="radio" name="reason" value="emergency"> Real emergency 🚑</label>
+        </fieldset>
+
+        <div class="select-wrapper">
+            <select class="custom-select">
+                <option>SELECT</option>
+                <option>🫀 CARDIOLOGIST</option>
+                <option>😔 PEDIATRICS</option>
+                <option>😰 INTERVENTIONAL CARDIOLOGY</option>
+                <option>🤒 FEVER</option>
+                <option>🤧 COLD & COUGH</option>
+                <option>🤕 HEADACHE</option>
+                <option>💔 BP / SUGAR</option>
+                <option>😴 SLEEP PROBLEM</option>
+                <option>💀 SERIOUS DISEASE</option>
+                <option>😱 CANCER</option>
+                <option>🤧 JUST COLD</option>
+                <option>🌚 UNKNOWN</option>
+            </select>
+        </div>
+        <br><br>
+
+        <!-- Gender -->
+        <fieldset class="gender-fieldset">
+            <legend>GENDER</legend>
+            <label><input type="radio" name="gender" value="male"> 🤵🏻‍♂️ MALE</label><br>
+            <label><input type="radio" name="gender" value="female"> 👩🏻‍⚕️ FEMALE</label><br>
+            <label><input type="radio" name="gender" value="other"> OTHERS</label>
+        </fieldset>
+        <br>
+
+        <!-- Payment -->
+        <fieldset class="gender-fieldset">
+            <legend>PAYMENT</legend>
+            <label><input type="radio" name="payment" value="credit-card"> CREDIT CARD</label><br>
+            <label><input type="radio" name="payment" value="upi"> UPI</label><br>
+            <label><input type="radio" name="payment" value="cash"> CASH</label>
+        </fieldset>
+        <br>
+
+        <input type="submit" value="Save Me Doctor 🙏" class="submit-btn">
+    </form>
+</body>
+<!-- FOOTER -->
+     <footer class="site-footer">
+
+    <div class="footer-container">
+
+        <!-- About -->
+        <div class="footer-col">
+            <h3>About Us</h3>
+            <p>
+                <ul>Dr Praveen Kumar A – Expert in lifestyle disease reversal, an acclaimed
+                author, speaker, and specialist in <strong>natural health</strong>.
+                He has helped a large number of patients of different diseases
+                and reversed it through natural healing, researcher of medicine,
+                launched own natural products for <strong>diabetes reversal</strong>,
+                nutrition and <strong>drug-free healing</strong>.</ul>
+            </p>
+            <a href="about01.html" class="footer-link">For More Details</a>
+
+            <h4>Find Us On:</h4>
+            <div class="social-icons">
+    <a href="https://www.facebook.com/profile.php?id=100053479690246" class="facebook"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.youtube.com/@dancer_praveen" class="youtube"><i class="fab fa-youtube"></i></a>
+    <a href="https://www.linkedin.com/in/praveen-kumar-792b8a395/" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+
+    <a href="https://www.instagram.com/praveeneyy19/" class="instagram"><i class="fab fa-instagram"></i></a>
+</div>
+
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Biswas E-Magazine</a></li>
+                <li><a href="#">Download Free Ebook</a></li>
+                <li><a href="#">Coronakaal.tv</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Blogs</a></li>
+                <li><a href="#">Credentials</a></li>
+                <li><a href="#">Research Papers</a></li>
+                <li><a href="#">Refund & Cancellation Policy</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Shipping Policy</a></li>
+            </ul>
+        </div>
+
+        <!-- Live -->
+        <div class="footer-col">
+            <h3>Join Dr. PK Clinic</h3>
+            <p><ul>To be a part of Dr. Praveen Kumar ’s
+                next LIVE event</ul>
+            </p>
+            <a href="https://youtu.be/28CYhgjrBLA?si=qzg48QoZ8obTjWdv" class="watch-live">CARDIOVASCULAR SYSTEM OVERVIEW</a>
+            <a href="appointment01.html" class="appointment">Book Appointment</a>
+        </div>
+        <footer class="footer">
+    <h3>Download App</h3>
+     <div class="store-buttons">
+        <a href="https://play.google.com/store/apps/details?id=com.needstreet.health.hppatient">
+            <img src="playstoret.png" alt="Get it on Google Play">
+        </a>
+        <a href="https://apps.apple.com/in/app/continuouscare-health-app/id674531353?utm_source=chatgpt.com">
+            <img src="appstoret.png" alt="Download on the App Store">
+        </a>
+    </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p class="text-white">&copy; 2026Dr. PK Clinic. All Rights Reserved.</p>
+    </div>
+
+    </footer>
+</html>
